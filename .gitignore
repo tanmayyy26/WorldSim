@@ -100,3 +100,12 @@ backend/data/*.csv
 
 # Cache
 .cache/
+node_modules/
+dist/
+app/node_modules/
+app/dist/
+node_modules/
+dist/
+app/node_modules/
+app/dist/
+.env
